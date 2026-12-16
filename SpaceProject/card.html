@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space project</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar md:navbar-expand bg-1" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Главная</a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" tabindex="-1" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarDrawerLabel">Меню</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body mb-2 md:mb-0">
+                    <ul class="nav navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="forma.html">Войти в аккаунт</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="card.html">Планеты</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="images.html">Загадки Вселенной</a>
+                        </li>
+                    </ul>
+                    <form class="hstack gap-2" role="search">
+                        <input class="form-control" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn-solid btn-icon theme-secondary" type="submit">
+                            <svg class="bi" width="16" height="16">
+                                <use href="#search" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+
+    <img src="Card.gif" class="img-fluid mx-auto d-block" alt="MoonGoAway">
+
+<div class="container">
+    <div class="row justify-content-center g-3">
+        <div class="col-auto">
+            <section class="card h-100" style="max-width: 320px">
+                <img src="Earth.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h4 class="card-title">Чем особенна планета Земля?</h4>
+                    <p class="card-text">Земля — третья по удалённости от Солнца планета Солнечной системы, крупнейшая и самая плотная среди планет земной группы, а также единственное известное астрономическое тело, населённое живыми организмами, возраст - Около 4,54 млрд лет</p>
+                    <a href="https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%BB%D1%8F" class="btn-solid theme-primary">Подробнее</a>
+                </div>
+            </section>
+        </div>
+        <div class="col-auto">
+            <section class="card h-100" style="max-width: 320px">
+                <img src="Venus.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h4 class="card-title">Чем особенна планета Венера?</h4>
+                    <p class="card-text">Венера — вторая по удалённости от Солнца планета и самая горячая в Солнечной системе, со средней температурой у поверхности около 462–467 °C. Из-за близких размеров и массы её часто называют «сестрой» Земли, но условия там экстремальные, возраст - 4,53 миллиарда лет</p>
+                    <a href="https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D0%B0" class="btn-solid theme-primary">Подробнее</a>
+                </div>
+            </section>
+        </div>
+        <div class="col-auto">
+            <section class="card h-100" style="max-width: 320px">
+                <img src="Mars.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h4 class="card-title">Чем особенна планета Марс?</h4>
+                    <p class="card-text">Марс — четвертая планета от Солнца, известная своим ржаво-красным цветом и наибольшим сходством с Землей среди всех планет Солнечной системы. Он отличается экстремальными формами рельефа, суровым климатом с разреженной атмосферой и наличием запасов водяного льда</p>
+                    <a href="https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%81" class="btn-solid theme-primary">Подробнее</a>
+                </div>
+            </section>
+        </div>
+        <div class="col-auto">
+            <section class="card h-100" style="max-width: 320px">
+                <img src="Mercury.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h4 class="card-title">Чем особенна планета Меркурий?</h4>
+                    <p class="card-text">Меркурий — самая маленькая и ближайшая к Солнцу планета Солнечной системы, отличающаяся экстремальными перепадами температур и гигантским металлическим ядром. Несмотря на скромные размеры, она уступает по плотности только Земле и обладает уникальной орбитальной динамикой</p>
+                    <a href="https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%80%D0%BA%D1%83%D1%80%D0%B8%D0%B9" class="btn-solid theme-primary">Подробнее</a>
+                </div>
+            </section>
+        </div>
+        <div class="col-auto">
+            <section class="card h-100" style="max-width: 320px">
+                <img src="Jupiter.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h4 class="card-title">Чем особенна планета Юпитер?</h4>
+                    <p class="card-text">Юпитер — самая большая и массивная планета Солнечной системы. Это пятый от Солнца газовый гигант, который во многом определяет архитектуру и безопасность нашего космического окружения</p>
+                    <a href="https://ru.wikipedia.org/wiki/%D0%AE%D0%BF%D0%B8%D1%82%D0%B5%D1%80" class="btn-solid theme-primary">Подробнее</a>
+                </div>
+            </section>
+        </div>
+        <div class="col-auto">
+            <section class="card h-100" style="max-width: 320px">
+                <img src="Saturn.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h4 class="card-title">Чем особенна планета Сатурн?</h4>
+                    <p class="card-text">Сатурн — шестая от Солнца планета и второй по величине газовый гигант, который выделяется яркой системой колец, самой низкой плотностью среди планет и необычными атмосферными явлениями</p>
+                    <a href="https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%82%D1%83%D1%80%D0%BD" class="btn-solid theme-primary">Подробнее</a>
+                </div>
+            </section>
+        </div>
+        <img src="Moon.gif" class="img-fluid mx-auto d-block" alt="MoonGoAway">
+    </div>
+</div>
+
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+</body>
+</html>
